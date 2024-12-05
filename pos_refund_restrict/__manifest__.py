@@ -16,7 +16,7 @@
             'pos_refund_restrict/static/src/js/RefundRestriction.js',
         ],
     },
-    'images':['images/cover.png','static/description/images/denied.png','static/description/images/ref button.png'],
+    'images':['static/description/images/denied.png','static/description/images/ref button.png','images/cover.png',],
     'installable': True,
     'application': False,
     'auto_install': False,
