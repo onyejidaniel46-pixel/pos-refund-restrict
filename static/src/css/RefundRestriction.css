@@ -1,0 +1,12 @@
+.readonly {
+    pointer-events: none;
+    opacity: 0.5;
+    position: relative;
+}
+
+.readonly .fa-lock {
+    position: absolute;
+    top: 50%;
+    right: 10px;
+    transform: translateY(-50%);
+}
