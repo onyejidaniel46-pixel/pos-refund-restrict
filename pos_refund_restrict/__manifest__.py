@@ -4,8 +4,6 @@
     'summary': 'Restrict refund button access to manager group in POS',
     'author': 'Ohia Ikenna MarkHenry',
     'website': 'https://bitlect.net',
-    'price': 30,
-    'currency': 'USD',
     'category': 'Point of Sale',
     'depends': ['point_of_sale'],
     'data': [
