@@ -1,8 +1,8 @@
 {
     'name': 'POS Refund Restrict',
-    'version': '1.0',
+    'version': '17.0.1.0.0',
     'summary': 'Restrict refund button access to manager group in POS',
-    'author': 'Ohia Ikenna MarkHenry',
+    'author': 'Onyeji Daniel',
     'website': 'https://bitlect.net',
     'category': 'Point of Sale',
     'depends': ['point_of_sale'],
@@ -10,12 +10,18 @@
         'security/pos_security.xml',
     ],
     'assets': {
-        'point_of_sale.assets': [
+        'point_of_sale._assets_pos': [
             'pos_refund_restrict/static/src/js/RefundRestriction.js',
             'pos_refund_restrict/static/src/js/TicketScreenRefundLock.js',
+            'pos_refund_restrict/static/src/css/RefundRestriction.css',
         ],
     },
-    'images':['static/description/images/denied.png','static/description/images/ref button.png','images/cover.png',],
+    'images': [
+        'static/description/icon.png',
+        'static/description/images/denied.png',
+        'static/description/images/ref button.png',
+        'images/cover.png',
+    ],
     'installable': True,
     'application': False,
     'auto_install': False,
