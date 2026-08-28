@@ -13,7 +13,7 @@
         'point_of_sale._assets_pos': [
             'pos_refund_restrict/static/src/js/RefundRestriction.js',
             'pos_refund_restrict/static/src/js/TicketScreenRefundLock.js',
-            'pos_refund_restrict/static/src/css/RefundRestriction.css',
+            'pos_refund_restrict/static/src/xml/refund_restriction.xml',
         ],
     },
     'images': [

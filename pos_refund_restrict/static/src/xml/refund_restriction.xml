@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-inherit="point_of_sale.RefundButton" t-inherit-mode="extension">
+        <xpath expr="//button" position="inside">
+            <i t-if="!refundAccess.hasManagerAccess"
+                class="fa fa-lock ms-1"
+                role="img"
+                aria-label="Refund restricted"
+                title="Refund restricted" />
+        </xpath>
+    </t>
+
+    <t t-inherit="point_of_sale.ActionpadWidget" t-inherit-mode="extension">
+        <xpath expr="//button[contains(@class, 'pay-order-button')]" position="inside">
+            <i t-if="props.actionType === 'refund' and !refundAccess.hasManagerAccess"
+                class="fa fa-lock ms-1"
+                role="img"
+                aria-label="Refund restricted"
+                title="Refund restricted" />
+        </xpath>
+    </t>
+</templates>
